@@ -3,117 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shinchan - Homepage</title>
+    <title>Word Scramble Game</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <img src="assets/shin-chan-banner.jpg" alt="Shinchan Banner" class="hero-img">
-        <h1>THE NAUGHTIEST BOY IN TOWN</h1>
-    </header>
+    <div class="container">
+        <h1>Word Scramble Game</h1>
+        <p>Try to guess the word!</p>
+        
+        <h2 id="scrambledWord">flyfu</h2>
+        
+        <input type="text" id="answer" placeholder="Enter answer">
+        
+        <div class="buttons">
+            <button id="checkBtn">Check Answer</button>
+            <button id="newWordBtn">New Word</button>
+        </div>
+        
+        <p id="message"></p>
+        
+        <img id="wordImage" src="" alt="Word Image">
+    </div>
 
-    <nav>
-        <a href="#game">Shinchan: Shiro and the Coal Town Game</a>
-        <a href="#characters">Characters</a>
-        <a href="#favorite">Who's your favorite?</a>
-    </nav>
-
-    <main>
-        <section id="game">
-            <h2>Shinchan: Shiro and the Coal Town</h2>
-            <p><strong>(Available on: Nintendo Switch and Windows PC)</strong></p>
-            <div class="video-wrapper">
-                <video controls poster="assets/shinchan-coal-town-poster.jpg">
-                    <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-            </div>
-        </section>
-
-        <section id="characters">
-            <h2>The Characters</h2>
-            <div class="character-grid">
-                <div class="char-card">
-                    <h3>Shinnosuke Nohara (Shinchan)</h3>
-                    <img src="assets/character-shinchan.png" alt="Shinchan">
-                    <p>The mischievous 5-year-old protagonist known for his hilarious antics and love of choco chips.</p>
-                </div>
-                <div class="char-card">
-                    <h3>Misae Nohara (Mom)</h3>
-                    <img src="assets/character-misae.webp" alt="Misae">
-                    <p>Shinchan's short-tempered but loving mother, always trying to keep him in line.</p>
-                </div>
-                <div class="char-card">
-                    <h3>Hiroshi Nohara (Dad)</h3>
-                    <img src="assets/character-hiroshi.webp" alt="Hiroshi">
-                    <p>The laid-back father who works at a company and enjoys his evening beer.</p>
-                </div>
-                <div class="char-card">
-                    <h3>Himawari (Sister)</h3>
-                    <img src="assets/character-himawari.png" alt="Himawari">
-                    <p>The youngest of the Noharas. Loves shiny objects and brand-name goods. Smiles sideways, like Shinchan</p>
-                </div>
-                <div class="char-card">
-                    <h3>Yukino Nohara (Shiro)</h3>
-                    <img src="assets/character-shiro.png" alt="Shiro">
-                    <p>The family dog — small, fluffy, and sometimes the most sensible member of the household.</p>
-                </div>
-                <div class="char-card">
-                    <h3>Toru Kazama</h3>
-                    <img src="assets/character-toru-kazama.webp" alt="Toru Kazama">
-                    <p>The smart and responsible friend of Shinchan, often the voice of reason in the group.</p>
-                </div>
-            </div>
-        </section>
-        <hr>
-
-        <section id="favorite">
-            <h2>Who's your favorite?</h2>
-            <form action="#" method="POST" class="styled-form">
-                <label for="fav-character">Who's your favorite character?</label>
-                <select id="fav-character" name="fav-character">
-                    <option value="shinchan">Shinchan</option>
-                    <option value="misae">Misae</option>
-                    <option value="hiroshi">Hiroshi</option>
-                    <option value="himawari">Himawari</option>
-                    <option value="shiro">Shiro</option>
-                    <option value="kazama">Toru Kazama</option>
-                </select>
-
-                <label for="other-character">Character not in the list? Write their name below:</label>
-                <input type="text" id="other-character" name="other-character" placeholder="Enter character name">
-
-                <label for="reason">Why do you like this character?</label>
-                <textarea id="reason" name="reason" rows="4" placeholder="State your reasons in a couple of lines..."></textarea>
-
-                <h3>Tell us a bit more about yourself</h3>
-                
-                <label for="name">Your Name:</label>
-                <input type="text" id="name" name="name" placeholder="Enter your name" required>
-
-                <label>Your Gender:</label>
-                <div class="radio-group">
-                    <input type="radio" id="male" name="gender" value="male">
-                    <label for="male">Male</label>
-                    &nbsp;&nbsp;
-                    <input type="radio" id="female" name="gender" value="female">
-                    <label for="female">Female</label>
-                </div>
-
-                <label for="dob">Your Date of Birth:</label>
-                <input type="date" id="dob" name="dob">
-
-                <label for="email">Your Email:</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email">
-
-                <button type="submit" class="submit-btn">Submit</button>
-            </form>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2025 Programming4</p>
-        <p>Get in touch with us: <a href="mailto:shinchan-lovers@justlearninghtml.com">shinchan-lovers@justlearninghtml.com</a></p>
-    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
